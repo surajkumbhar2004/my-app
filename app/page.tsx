@@ -823,14 +823,14 @@ export default function Home() {
               <div className={`contact-items reveal ${contactVisible ? "in" : ""} reveal-delay-1`}>
                 <div className="contact-item">
                   <div className="contact-icon-wrap">📍</div>
-                  <div><div className="c-label">Address</div><div className="c-val">Satara, Maharashtra, India</div></div>
+                  <div><div className="c-label">Address</div><div className="c-val">96,Bhople Nagar Solapur</div></div>
                 </div>
                 <div className="contact-item">
                   <div className="contact-icon-wrap">📞</div>
                   <div>
                     <div className="c-label">Phone</div>
                     <div className="c-val">+91 97641 90723</div>
-                    <div className="c-val">+91 97358 73231</div>
+                    <div className="c-val">+91 9730587231</div>
                   </div>
                 </div>
                 <div className="contact-item">
